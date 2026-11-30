@@ -1,4 +1,4 @@
-# Bite the Hand
+# Kledon: Feast of Omen
 
 A FluffVN visual novel in development, built on Ren'Py with the FluffVN engine layer.
 
