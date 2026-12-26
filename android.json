@@ -1,0 +1,27 @@
+{
+    "expansion": false,
+    "google_play_key": null,
+    "google_play_salt": null,
+    "heap_size": null,
+    "icon_name": "\u53ec\u5384\u4e4b\u5bb4 \u00b7 Kledon: Feast of Omen",
+    "include_pil": false,
+    "include_sqlite": false,
+    "key_alias": "kledon_feastofomen",
+    "key_password": "__PENDING__",
+    "keystore": "D:/Desktop/JAVAKS/sukavn-key/Kledon_FeastOfOmen-key.jks",
+    "keystore_password": "__PENDING__",
+    "layout": null,
+    "name": "\u53ec\u5384\u4e4b\u5bb4 \u00b7 Kledon: Feast of Omen",
+    "numeric_version": 12802,
+    "orientation": "sensorLandscape",
+    "package": "com.sukakanger.zhaoeyan",
+    "permissions": [
+        "VIBRATE"
+    ],
+    "source": false,
+    "store": "none",
+    "update_always": true,
+    "update_icons": true,
+    "update_keystores": false,
+    "version": "1.28.2-5-beta"
+}
